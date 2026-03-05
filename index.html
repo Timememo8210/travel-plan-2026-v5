@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>陈家2026暑假旅行 v5</title>
+<style>
+:root{--p:#2563eb;--a:#f59e0b;--g:#10b981;--r:#ef4444;--bg:#f8fafc;--c:#fff;--t:#1e293b;--m:#64748b;--b:#e2e8f0;--pp:#8b5cf6}
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,'PingFang SC','Microsoft YaHei',sans-serif;background:var(--bg);color:var(--t);line-height:1.7}
+.ct{max-width:1100px;margin:0 auto;padding:20px}
+header{background:linear-gradient(135deg,#1e3a5f,#2563eb,#0ea5e9);color:#fff;padding:40px 20px;text-align:center;border-radius:16px;margin-bottom:24px;position:relative;overflow:hidden}
+header::after{content:'✈️🇨🇭🇫🇷🗽';position:absolute;right:20px;bottom:10px;font-size:2em;opacity:.3}
+header h1{font-size:2em;margin-bottom:6px}header p{opacity:.9;font-size:1.05em}
+.badge{display:inline-block;background:rgba(255,255,255,.2);padding:4px 12px;border-radius:20px;font-size:.85em;margin:4px}
+.badge.price{background:rgba(16,185,129,.8);font-weight:700;font-size:1em}
+.s{background:var(--c);border-radius:12px;padding:24px;margin-bottom:20px;box-shadow:0 1px 3px rgba(0,0,0,.08)}
+.s h2{color:var(--p);font-size:1.3em;margin-bottom:14px;padding-bottom:8px;border-bottom:2px solid var(--b);display:flex;align-items:center;gap:8px}
+.s h3{color:var(--t);font-size:1.05em;margin:16px 0 8px}
+table{width:100%;border-collapse:collapse;margin:10px 0;font-size:.9em}
+th{background:#f1f5f9;padding:10px 12px;text-align:left;font-weight:600}
+td{padding:10px 12px;border-bottom:1px solid var(--b)}
+tr:hover td{background:#fafbfc}
+.hl{background:#fffbeb;border-left:4px solid var(--a);padding:12px 16px;border-radius:0 8px 8px 0;margin:10px 0}
+.tip{background:#ecfdf5;border-left:4px solid var(--g);padding:12px 16px;border-radius:0 8px 8px 0;margin:10px 0}
+.warn{background:#fef2f2;border-left:4px solid var(--r);padding:12px 16px;border-radius:0 8px 8px 0;margin:10px 0}
+.tag{display:inline-block;padding:2px 10px;border-radius:12px;font-size:.82em;font-weight:600;margin:2px}
+.tg{background:#dcfce7;color:#166534}.ty{background:#fef9c3;color:#854d0e}.tb{background:#dbeafe;color:#1e40af}.tr{background:#fee2e2;color:#991b1b}.tpp{background:#f3e8ff;color:#6b21a8}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
+.card{border:1px solid var(--b);border-radius:10px;padding:16px;transition:box-shadow .2s}.card:hover{box-shadow:0 4px 12px rgba(0,0,0,.1)}
+.price{font-size:1.1em;font-weight:700;color:var(--g)}
+.day-card{border:1px solid var(--b);border-radius:12px;overflow:hidden;margin-bottom:16px}
+.day-header{padding:12px 16px;font-weight:700;font-size:1.05em;display:flex;justify-content:space-between;align-items:center}
+.day-body{padding:16px}
+.day-body table{margin:0}
+.day-body td:first-child{width:60px;font-weight:600;color:var(--m);white-space:nowrap}
+.ch{background:linear-gradient(135deg,#fef3c7,#fef9c3)}.ch .day-header{background:#f59e0b;color:#fff}
+.fr{background:linear-gradient(135deg,#dbeafe,#eff6ff)}.fr .day-header{background:#2563eb;color:#fff}
+.us{background:linear-gradient(135deg,#fee2e2,#fef2f2)}.us .day-header{background:#ef4444;color:#fff}
+.fly{background:linear-gradient(135deg,#f3e8ff,#faf5ff)}.fly .day-header{background:#8b5cf6;color:#fff}
+.train-route{background:linear-gradient(90deg,#ecfdf5,#f0fdf4);border:2px solid var(--g);border-radius:12px;padding:20px;margin:12px 0;text-align:center}
+.train-route .emoji{font-size:2em;margin-bottom:8px}
+.train-route .route{font-size:1.1em;font-weight:700;color:var(--t)}
+.train-route .desc{color:var(--m);margin-top:4px}
+.bday{border:3px solid var(--a)!important;position:relative}
+.bday::before{content:'🎂🎉';position:absolute;top:-12px;right:16px;font-size:1.4em;background:#fff;padding:0 4px;border-radius:8px}
+.budget-total{background:linear-gradient(135deg,#dbeafe,#ecfdf5);border-radius:12px;padding:20px;text-align:center;margin:16px 0}
+.budget-total .amount{font-size:1.8em;font-weight:800;color:var(--p)}
+.budget-total .sub{color:var(--m);font-size:.95em}
+footer{text-align:center;padding:30px;color:var(--m);font-size:.9em}
+a{color:var(--p);text-decoration:none}a:hover{text-decoration:underline}
+@media(max-width:768px){header h1{font-size:1.4em}.ct{padding:10px}.s{padding:14px}table{font-size:.82em}th,td{padding:6px 8px}.grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="ct">
+
+<header>
+  <h1>🌍 陈家2026年暑假旅行计划</h1>
+  <p>上海 → 瑞士 → 🚄观光火车 → 巴黎 → 纽约 → 波特兰</p>
+  <div>
+    <span class="badge">👨‍👩‍👧‍👦 晓波+唐艺+Amy+Simon</span>
+    <span class="badge">📅 8/2 - 8/15</span>
+    <span class="badge">🗓 14天</span>
+    <span class="badge price">✈️ 机票 $1,324/人 × 4 = $5,296</span>
+  </div>
+</header>
+
+<!-- ROUTE MAP -->
+<div class="s">
+  <h2>🗺️ 行程路线</h2>
+  <div style="text-align:center;font-size:1.1em;padding:12px 0;line-height:2.2">
+    <span class="tag tb">🛫 上海PVG</span> ✈️ →
+    <span class="tag ty">🇨🇭 苏黎世 2晚</span> 🚄 →
+    <span class="tag ty">🇨🇭 因特拉肯 3晚</span> 🚄🏔️ →
+    <span class="tag tg">🚄 GoldenPass观光</span> →
+    <span class="tag ty">🇨🇭 日内瓦</span> 🚄 →
+    <span class="tag tb">🇫🇷 巴黎 4晚</span> ✈️ →
+    <span class="tag tr">🇺🇸 纽约 2晚</span> ✈️ →
+    <span class="tag tg">🏠 波特兰</span>
+  </div>
+</div>
+
+<!-- FLIGHTS -->
+<div class="s">
+  <h2>✈️ 机票（已锁定价格 $1,324/人）</h2>
+  <table>
+    <tr><th>#</th><th>日期</th><th>航班</th><th>路线</th><th>时刻</th><th>飞行</th></tr>
+    <tr style="background:#f0fdf4"><td>1</td><td>8/2 周日</td><td><a href="https://www.google.com/search?q=SWISS+LX189+PVG+ZRH+nonstop" target="_blank">SWISS 🔗</a></td><td>上海PVG → 苏黎世ZRH</td><td>10:05→18:15</td><td>14h10m 直飞</td></tr>
+    <tr style="background:#eff6ff"><td>2</td><td>8/12 周三</td><td><a href="https://www.google.com/search?q=French+bee+Paris+Orly+Newark+direct" target="_blank">French bee 🔗</a></td><td>巴黎ORY → 纽瓦克EWR</td><td>18:50→21:00</td><td>8h10m 直飞</td></tr>
+    <tr style="background:#fef2f2"><td>3</td><td>8/15 周六</td><td><a href="https://www.google.com/search?q=Delta+JFK+PDX+direct+flight" target="_blank">Delta 🔗</a></td><td>纽约JFK → 波特兰PDX</td><td>18:10→21:35</td><td>6h25m 直飞</td></tr>
+  </table>
+  <div class="hl">💰 <strong>4人机票总计：$5,296</strong>（$1,324 × 4）— 8月旺季3段全直飞，非常划算！</div>
+  <div class="warn">⚠️ 纽约注意：到达<strong>纽瓦克EWR</strong>，离开从<strong>JFK</strong>——两个不同机场，中间约1-1.5h车程</div>
+</div>
+
+<!-- SCENIC TRAIN -->
+<div class="s">
+  <h2>🚄 观光火车（瑞士→巴黎）</h2>
+
+  <div class="train-route">
+    <div class="emoji">🏔️ → 🍇 → 🏰 → 🗼</div>
+    <div class="route">因特拉肯 → 蒙特勒 → 日内瓦 → 巴黎</div>
+    <div class="desc">8月7日 · 全程约8小时 · 世界级景观铁路</div>
+  </div>
+
+  <h3>段落1：🏔️ GoldenPass Express（黄金山口快车）</h3>
+  <table>
+    <tr><th>项目</th><th>详情</th></tr>
+    <tr><td>路线</td><td><a href="https://www.goldenpass.ch/en" target="_blank">因特拉肯 Ost → 蒙特勒 Montreux 🔗</a></td></tr>
+    <tr><td>时长</td><td><strong>约3小时</strong></td></tr>
+    <tr><td>风景</td><td>⭐⭐⭐⭐⭐ 雪山 → 高山牧场 → 葡萄梯田 → 日内瓦湖</td></tr>
+    <tr><td>特色</td><td>全景玻璃车窗，2022年新线路，无需换车直达</td></tr>
+    <tr><td>价格</td><td>CHF 35-70/人（Swiss Travel Pass免费）</td></tr>
+  </table>
+
+  <h3>段落2：蒙特勒 → 日内瓦</h3>
+  <table>
+    <tr><td>路线</td><td>沿日内瓦湖畔行驶</td></tr>
+    <tr><td>时长</td><td>约1小时</td></tr>
+    <tr><td>风景</td><td>⭐⭐⭐⭐ 湖光山色+葡萄园+拉沃梯田（UNESCO世界遗产）</td></tr>
+  </table>
+
+  <h3>段落3：🚄 TGV Lyria 日内瓦 → 巴黎</h3>
+  <table>
+    <tr><td>路线</td><td><a href="https://www.tgv-lyria.com/en" target="_blank">Geneva Cornavin → Paris Gare de Lyon 🔗</a></td></tr>
+    <tr><td>时长</td><td><strong>3小时15分</strong></td></tr>
+    <tr><td>价格</td><td>早鸟€29-49/人，正常€80-130/人</td></tr>
+    <tr><td>到达</td><td>巴黎里昂车站（市中心）</td></tr>
+  </table>
+
+  <div class="tip">💡 <strong>8/7建议时间表：</strong>08:00因特拉肯出发 → 11:00蒙特勒（午餐+西庸城堡1h）→ 14:00日内瓦出发 → 17:15到达巴黎！<br>
+  4人火车票预估：<strong>$400-600</strong>（GoldenPass + 日内瓦短途 + TGV Lyria）</div>
+</div>
+
+<!-- DAILY ITINERARY -->
+<div class="s">
+  <h2>📅 每日行程</h2>
+
+  <!-- Day 1 -->
+  <div class="day-card fly">
+    <div class="day-header"><span>Day 1 · 8/2 周日</span><span class="tag tb">🛫 上海→苏黎世</span></div>
+    <div class="day-body">
+      <table>
+        <tr><td>07:30</td><td>到达浦东机场PVG，办理值机</td></tr>
+        <tr><td>10:05</td><td>✈️ <strong>SWISS起飞</strong>，直飞苏黎世</td></tr>
+        <tr><td>18:15</td><td>🛬 抵达苏黎世ZRH（当地时间）</td></tr>
+        <tr><td>19:30</td><td>入住酒店，苏黎世老城晚餐</td></tr>
+      </table>
+    </div>
+  </div>
+
+  <!-- Day 2 -->
+  <div class="day-card ch">
+    <div class="day-header"><span>Day 2 · 8/3 周一</span><span class="tag ty">🇨🇭 苏黎世</span></div>
+    <div class="day-body">
+      <table>
+        <tr><td>09:00</td><td>苏黎世老城漫步：Lindenhof山丘全景</td></tr>
+        <tr><td>10:30</td><td>🏛 <a href="https://www.landesmuseum.ch/en" target="_blank">瑞士国家博物馆 🔗</a></td></tr>
+        <tr><td>12:00</td><td>班霍夫大街午餐+逛街</td></tr>
+        <tr><td>14:00</td><td>🚢 苏黎世湖游船（1小时）</td></tr>
+        <tr><td>16:00</td><td>Niederdorf老城区闲逛，吃巧克力 🍫</td></tr>
+        <tr><td>19:00</td><td>湖畔晚餐</td></tr>
+      </table>
+    </div>
+  </div>
+
+  <!-- Day 3 -->
+  <div class="day-card ch">
+    <div class="day-header"><span>Day 3 · 8/4 周二</span><span class="tag ty">🇨🇭 苏黎世→因特拉肯</span></div>
+    <div class="day-body">
+      <table>
+        <tr><td>09:00</td><td>退房，早餐</td></tr>
+        <tr><td>10:00</td><td>🚄 火车苏黎世→因特拉肯（约2小时，经伯尔尼）</td></tr>
+        <tr><td>12:00</td><td>抵达因特拉肯Ost，入住酒店</td></tr>
+        <tr><td>13:00</td><td>午餐，Höheweg大道散步看少女峰</td></tr>
+        <tr><td>15:00</td><td>🚗 取租车，开往<strong>劳特布鲁嫩</strong>（20min）</td></tr>
+        <tr><td>15:30</td><td>💧 施陶巴赫瀑布 Staubbach Falls</td></tr>
+        <tr><td>17:00</td><td>特吕默尔巴赫瀑布 Trümmelbach Falls（山体内瀑布）</td></tr>
+        <tr><td>19:00</td><td>回因特拉肯晚餐 🧀</td></tr>
+      </table>
+    </div>
+  </div>
+
+  <!-- Day 4 - Amy Birthday! -->
+  <div class="day-card ch bday">
+    <div class="day-header"><span>Day 4 · 8/5 周三</span><span class="tag ty">🎂 Amy 13岁生日！少女峰</span></div>
+    <div class="day-body">
+      <table>
+        <tr><td>07:00</td><td>🎂🎈 生日快乐Amy！房间惊喜</td></tr>
+        <tr><td>08:00</td><td>出发前往 <a href="https://www.jungfrau.ch/en-gb/" target="_blank"><strong>少女峰 Jungfraujoch</strong> 🔗</a></td></tr>
+        <tr><td>08:30</td><td>🚂 齿轮火车：因特拉肯→劳特布鲁嫩→小沙伊德克→少女峰</td></tr>
+        <tr><td>10:30</td><td>⛰️ <strong>到达海拔3,454m！欧洲之巅过生日！</strong></td></tr>
+        <tr><td>11:00</td><td>冰宫 · 斯芬克斯观景台 · 阿莱奇冰川 ❄️</td></tr>
+        <tr><td>13:00</td><td>🎂 山顶餐厅生日午餐</td></tr>
+        <tr><td>15:00</td><td>下山，Kleine Scheidegg拍照</td></tr>
+        <tr><td>17:00</td><td>回因特拉肯休息</td></tr>
+        <tr><td>19:00</td><td>🎂🍽️ <strong>Amy生日晚餐！</strong>推荐 Restaurant Schuh（百年巧克力屋）</td></tr>
+      </table>
+      <div class="hl">🎂 提前联系酒店安排生日蛋糕+气球！少女峰铁路票 ~CHF 240/人（<a href="https://www.jungfrau.ch/en-gb/" target="_blank">jungfrau.ch 🔗</a> 提前买有折扣）</div>
+    </div>
+  </div>
+
+  <!-- Day 5 -->
+  <div class="day-card ch">
+    <div class="day-header"><span>Day 5 · 8/6 周四</span><span class="tag ty">🇨🇭 自驾环湖</span></div>
+    <div class="day-body">
+      <table>
+        <tr><td>09:00</td><td>🚗 自驾出发 → <strong>布里恩茨湖</strong>东岸</td></tr>
+        <tr><td>10:00</td><td>💧 吉斯巴赫瀑布 Giessbach Falls（坐古老缆车）</td></tr>
+        <tr><td>11:30</td><td>🪵 布里恩茨小镇 — 木雕之乡</td></tr>
+        <tr><td>12:30</td><td>湖边午餐</td></tr>
+        <tr><td>14:00</td><td>🏰 <strong>施皮茨 Spiez</strong> — 施皮茨城堡+湖景</td></tr>
+        <tr><td>16:00</td><td>🏊 图恩湖游泳（8月水温~20°C）</td></tr>
+        <tr><td>18:00</td><td>回因特拉肯</td></tr>
+        <tr><td>19:00</td><td>瑞士告别晚餐：芝士火锅 Fondue 🧀</td></tr>
+      </table>
+    </div>
+  </div>
+
+  <!-- Day 6 - Scenic Train Day! -->
+  <div class="day-card ch" style="border:2px solid var(--g)">
+    <div class="day-header" style="background:var(--g)"><span>Day 6 · 8/7 周五</span><span class="tag tg">🚄 观光火车日！→巴黎</span></div>
+    <div class="day-body">
+      <table>
+        <tr><td>07:00</td><td>退房，还租车</td></tr>
+        <tr><td>08:05</td><td>🚄 <strong>GoldenPass Express</strong> 因特拉肯→蒙特勒</td></tr>
+        <tr><td></td><td>🏔️ 全景玻璃车窗：雪山→牧场→葡萄梯田→日内瓦湖</td></tr>
+        <tr><td>11:04</td><td>🛬 到达蒙特勒 Montreux</td></tr>
+        <tr><td>11:15</td><td>🏰 <a href="https://www.chillon.ch/en/" target="_blank"><strong>西庸城堡 Château de Chillon</strong> 🔗</a>（步行15min）</td></tr>
+        <tr><td>12:30</td><td>蒙特勒湖畔午餐 🍝</td></tr>
+        <tr><td>13:30</td><td>🚄 火车 蒙特勒→日内瓦（50min，沿UNESCO拉沃梯田）</td></tr>
+        <tr><td>14:25</td><td>到达日内瓦 Cornavin</td></tr>
+        <tr><td>15:08</td><td>🚄 <strong>TGV Lyria</strong> 日内瓦→巴黎</td></tr>
+        <tr><td>18:23</td><td>🗼 <strong>到达巴黎 Gare de Lyon！</strong></td></tr>
+        <tr><td>19:00</td><td>打车/地铁到酒店，入住</td></tr>
+        <tr><td>20:00</td><td>巴黎第一顿晚餐！🥐</td></tr>
+      </table>
+      <div class="tip">🚄 今天是整个旅程的亮点之一！GoldenPass被评为瑞士最美铁路线之一。建议坐<strong>右侧靠窗</strong>（朝湖方向）。</div>
+    </div>
+  </div>
+
+  <!-- Day 7 -->
+  <div class="day-card fr">
+    <div class="day-header"><span>Day 7 · 8/8 周五</span><span class="tag tb">🇫🇷 巴黎 Day 1</span></div>
+    <div class="day-body">
+      <table>
+        <tr><td>09:00</td><td>🥐 法式早餐</td></tr>
+        <tr><td>10:00</td><td>🗼 <a href="https://www.toureiffel.paris/en" target="_blank"><strong>埃菲尔铁塔</strong> 🔗</a>（提前预约登顶！）</td></tr>
+        <tr><td>12:30</td><td>战神广场野餐或附近午餐</td></tr>
+        <tr><td>14:00</td><td>🚢 <a href="https://www.bateaux-mouches.fr/en" target="_blank">塞纳河游船 🔗</a> Bateaux Mouches（1小时）</td></tr>
+        <tr><td>15:30</td><td>🎨 <a href="https://www.musee-orsay.fr/en" target="_blank">奥赛博物馆 🔗</a>（印象派名画）</td></tr>
+        <tr><td>18:00</td><td>圣日耳曼街区漫步，咖啡馆歇脚</td></tr>
+        <tr><td>19:30</td><td>晚餐推荐：<a href="https://www.google.com/search?q=Le+Relais+de+l%27Entrecote+Paris" target="_blank">Le Relais de l'Entrecôte 🔗</a>（只卖牛排薯条，不用看菜单！）</td></tr>
+      </table>
+    </div>
+  </div>
+
+  <!-- Day 8 -->
+  <div class="day-card fr">
+    <div class="day-header"><span>Day 8 · 8/9 周六</span><span class="tag tb">🇫🇷 巴黎 Day 2</span></div>
+    <div class="day-body">
+      <table>
+        <tr><td>09:00</td><td>🎨 <a href="https://www.louvre.fr/en" target="_blank"><strong>卢浮宫</strong> 🔗</a>（提前买票！蒙娜丽莎·胜利女神·维纳斯）</td></tr>
+        <tr><td>12:30</td><td>杜乐丽花园午餐</td></tr>
+        <tr><td>14:00</td><td>协和广场 → <strong>香榭丽舍大街</strong>漫步</td></tr>
+        <tr><td>15:30</td><td>🏛 <strong>凯旋门</strong>登顶（俯瞰12条放射大道）</td></tr>
+        <tr><td>17:00</td><td>玛黑区闲逛（时尚店铺+美食）</td></tr>
+        <tr><td>19:30</td><td>🌅 <strong>蒙马特高地</strong> 圣心大教堂看日落</td></tr>
+        <tr><td>20:30</td><td>画家广场附近晚餐</td></tr>
+      </table>
+    </div>
+  </div>
+
+  <!-- Day 9 -->
+  <div class="day-card fr">
+    <div class="day-header"><span>Day 9 · 8/10 周日</span><span class="tag tb">🇫🇷 凡尔赛宫一日游</span></div>
+    <div class="day-body">
+      <table>
+        <tr><td>08:30</td><td>🚄 RER C线到凡尔赛（约40分钟）</td></tr>
+        <tr><td>09:30</td><td>🏰 <a href="https://www.chateauversailles.fr/en" target="_blank"><strong>凡尔赛宫</strong> 🔗</a>（镜厅·国王寝宫）</td></tr>
+        <tr><td>12:00</td><td>凡尔赛花园漫步+午餐</td></tr>
+        <tr><td>14:00</td><td>🌳 大小特里亚农宫 + 玛丽·安托瓦内特庄园</td></tr>
+        <tr><td>16:00</td><td>返回巴黎</td></tr>
+        <tr><td>17:30</td><td>🛍 自由购物时间（老佛爷/春天百货）</td></tr>
+        <tr><td>20:00</td><td>晚餐</td></tr>
+      </table>
+    </div>
+  </div>
+
+  <!-- Day 10 -->
+  <div class="day-card fr">
+    <div class="day-header"><span>Day 10 · 8/11 周一</span><span class="tag tb">🇫🇷 巴黎 Day 4</span></div>
+    <div class="day-body">
+      <table>
+        <tr><td>09:00</td><td>悠闲早餐，打包行李</td></tr>
+        <tr><td>10:30</td><td>🕌 巴黎圣母院（外观+周边）/ 莎士比亚书店</td></tr>
+        <tr><td>12:00</td><td>拉丁区午餐</td></tr>
+        <tr><td>14:00</td><td>🏛 先贤祠 或 橘园美术馆（莫奈睡莲）</td></tr>
+        <tr><td>16:00</td><td>最后的巴黎购物+纪念品</td></tr>
+        <tr><td>19:00</td><td>告别巴黎晚餐！🍷</td></tr>
+        <tr><td>21:00</td><td>塞纳河畔散步看铁塔灯光秀（整点闪烁5分钟 ✨）</td></tr>
+      </table>
+    </div>
+  </div>
+
+  <!-- Day 11 -->
+  <div class="day-card fly">
+    <div class="day-header"><span>Day 11 · 8/12 周二</span><span class="tag tpp">🇫🇷→🇺🇸 飞纽约</span></div>
+    <div class="day-body">
+      <table>
+        <tr><td>09:00</td><td>退房，寄存行李</td></tr>
+        <tr><td>10:00</td><td>最后半天自由活动（推荐：Merci买手店/甜品店打卡）</td></tr>
+        <tr><td>12:30</td><td>午餐</td></tr>
+        <tr><td>15:00</td><td>出发去 <strong>Orly机场</strong>（地铁/OrlyBus 约40min）</td></tr>
+        <tr><td>16:30</td><td>到达ORY，办理值机</td></tr>
+        <tr><td>18:50</td><td>✈️ <strong>French bee起飞</strong> ORY→EWR</td></tr>
+        <tr><td>21:00</td><td>🛬 抵达纽瓦克EWR（当地时间，比巴黎-6h）</td></tr>
+        <tr><td>22:30</td><td>入住曼哈顿酒店，🌃 时代广场夜景</td></tr>
+      </table>
+    </div>
+  </div>
+
+  <!-- Day 12 -->
+  <div class="day-card us">
+    <div class="day-header"><span>Day 12 · 8/13 周三</span><span class="tag tr">🇺🇸 纽约 Day 1</span></div>
+    <div class="day-body">
+      <table>
+        <tr><td>09:00</td><td>🗽 <a href="https://www.statueofliberty.org" target="_blank"><strong>自由女神像</strong> 🔗</a> + 埃利斯岛（提前预约渡轮！）</td></tr>
+        <tr><td>12:00</td><td>回曼哈顿下城，华尔街铜牛🐂 拍照</td></tr>
+        <tr><td>12:30</td><td>Chinatown 或 Little Italy 午餐</td></tr>
+        <tr><td>14:30</td><td>🌉 步行布鲁克林大桥（30min，拍曼哈顿天际线）</td></tr>
+        <tr><td>16:00</td><td>DUMBO区网红打卡</td></tr>
+        <tr><td>18:00</td><td>回曼哈顿，<a href="https://www.google.com/search?q=Edge+Hudson+Yards+observation+deck" target="_blank"><strong>Edge观景台</strong> 🔗</a> 看日落 🌇</td></tr>
+        <tr><td>20:00</td><td>晚餐推荐：<a href="https://www.google.com/search?q=Joe%27s+Pizza+NYC" target="_blank">Joe's Pizza 🔗</a>（纽约最经典pizza）</td></tr>
+      </table>
+    </div>
+  </div>
+
+  <!-- Day 13 -->
+  <div class="day-card us">
+    <div class="day-header"><span>Day 13 · 8/14 周四</span><span class="tag tr">🇺🇸 纽约 Day 2</span></div>
+    <div class="day-body">
+      <table>
+        <tr><td>09:00</td><td>🌳 <strong>中央公园</strong> 散步、划船（Bethesda喷泉）</td></tr>
+        <tr><td>11:00</td><td>🏛 <a href="https://www.metmuseum.org" target="_blank"><strong>大都会博物馆</strong> 🔗</a>（世界四大博物馆之一）</td></tr>
+        <tr><td>13:00</td><td>博物馆咖啡厅午餐</td></tr>
+        <tr><td>14:30</td><td>🛍 第五大道（Apple Store·Nike·Tiffany）</td></tr>
+        <tr><td>16:30</td><td>洛克菲勒中心 / <a href="https://www.google.com/search?q=Top+of+the+Rock+NYC" target="_blank">Top of the Rock 🔗</a></td></tr>
+        <tr><td>18:30</td><td>时代广场拍照 📸</td></tr>
+        <tr><td>19:30</td><td>🎭 <a href="https://www.broadway.com" target="_blank"><strong>百老汇</strong> 🔗</a>（推荐 Wicked / Hamilton / Lion King）</td></tr>
+        <tr><td>22:00</td><td>回酒店，收拾行李</td></tr>
+      </table>
+    </div>
+  </div>
+
+  <!-- Day 14 -->
+  <div class="day-card fly">
+    <div class="day-header"><span>Day 14 · 8/15 周五</span><span class="tag tg">🏠 回家！</span></div>
+    <div class="day-body">
+      <table>
+        <tr><td>09:00</td><td>悠闲早餐+退房</td></tr>
+        <tr><td>10:00</td><td>最后的纽约时光（Chelsea Market / High Line 高线公园）</td></tr>
+        <tr><td>12:00</td><td>午餐</td></tr>
+        <tr><td>14:30</td><td>出发去 <strong>JFK机场</strong>（注意不是EWR！约1h）</td></tr>
+        <tr><td>16:00</td><td>到达JFK，办理值机</td></tr>
+        <tr><td>18:10</td><td>✈️ <strong>Delta起飞</strong> JFK→PDX</td></tr>
+        <tr><td>21:35</td><td>🏠 <strong>到达波特兰！回家！</strong> 🎉</td></tr>
+      </table>
+      <div class="tip">🏠 8/16-17 周末两天倒时差，9/1 开学，时间刚好！</div>
+    </div>
+  </div>
+
+</div>
+
+<!-- HOTELS -->
+<div class="s">
+  <h2>🏨 住宿方案（优先家庭套间/公寓）</h2>
+  <div class="hl">💡 策略：优先找1间家庭套间或2卧室公寓（~$300-450/晚），比2间标准房（$600/晚）省一半！</div>
+
+  <h3>🇨🇭 苏黎世（8/2-3，2晚）</h3>
+  <div class="grid">
+    <div class="card"><h4><a href="https://www.google.com/search?q=Novotel+Zurich+City+West+family+room+booking.com" target="_blank">Novotel Zurich City West 🔗</a></h4><p>家庭房可住4人 · 近中央火车站</p><p class="price">~$250-300/晚（1间）</p></div>
+    <div class="card"><h4><a href="https://www.google.com/search?q=SACO+Zurich+apartment+2+bedroom+booking.com" target="_blank">SACO Zurich 公寓 🔗</a></h4><p>2卧公寓 · 有厨房 · 适合家庭</p><p class="price">~$300-400/晚（1套）</p></div>
+  </div>
+
+  <h3>🇨🇭 因特拉肯（8/4-6，3晚）🎂</h3>
+  <div class="grid">
+    <div class="card" style="border-color:var(--a)"><h4><a href="https://www.google.com/search?q=Interlaken+2+bedroom+apartment+booking.com+family" target="_blank">2卧室公寓 ⭐推荐 🔗</a></h4><p>阿尔卑斯风格公寓 · 2卧+客厅+厨房 · 少女峰景观</p><p class="price">~$250-350/晚（1套）</p></div>
+    <div class="card"><h4><a href="https://www.google.com/search?q=Hotel+Interlaken+family+suite+booking.com" target="_blank">Hotel Interlaken 家庭套间 🔗</a></h4><p>600年历史 · 可安排生日惊喜</p><p class="price">~$350-450/晚（套间）</p></div>
+  </div>
+
+  <h3>🇫🇷 巴黎（8/7-11，4晚）</h3>
+  <div class="grid">
+    <div class="card"><h4><a href="https://www.google.com/search?q=Paris+2+bedroom+apartment+Marais+booking.com" target="_blank">玛黑区2卧公寓 ⭐推荐 🔗</a></h4><p>市中心 · 有厨房做早餐 · 省餐费</p><p class="price">~$300-450/晚（1套）</p></div>
+    <div class="card"><h4><a href="https://www.google.com/search?q=Citadines+Tour+Eiffel+Paris+2+bedroom+apart+hotel" target="_blank">Citadines Apart'Hotel 🔗</a></h4><p>公寓式酒店 · 近铁塔 · 2卧单元</p><p class="price">~$350-500/晚（1套）</p></div>
+  </div>
+
+  <h3>🇺🇸 纽约（8/12-14，2晚）</h3>
+  <div class="grid">
+    <div class="card"><h4><a href="https://www.google.com/search?q=Hampton+Inn+Times+Square+Central+family+room+booking.com" target="_blank">Hampton Inn Times Sq 🔗</a></h4><p>含早餐！2张Queen床 · 4人刚好</p><p class="price">~$280-350/晚（1间）</p></div>
+    <div class="card"><h4><a href="https://www.google.com/search?q=Residence+Inn+Manhattan+Times+Square+2+bedroom+suite" target="_blank">Residence Inn 套间 🔗</a></h4><p>万豪旗下 · 2卧套间 · 含早+厨房</p><p class="price">~$400-500/晚（套间）</p></div>
+  </div>
+</div>
+
+<!-- BUDGET -->
+<div class="s">
+  <h2>💰 预算总览（4人）</h2>
+
+  <table>
+    <tr><th>项目</th><th>明细</th><th>费用</th></tr>
+    <tr style="background:#f0fdf4"><td>✈️ <strong>机票（3段全直飞）</strong></td><td>$1,324 × 4人</td><td><strong>$5,296</strong></td></tr>
+    <tr><td>🚄 火车</td><td>苏黎世→因特拉肯 + GoldenPass + TGV</td><td>$500-700</td></tr>
+    <tr><td>🚗 瑞士租车</td><td>3天（因特拉肯取，还车）+ 油费</td><td>$400-500</td></tr>
+    <tr><td>🚕 当地交通</td><td>机场接送+地铁+打车</td><td>$400-500</td></tr>
+    <tr><td colspan="3" style="background:#f1f5f9;font-weight:600">🏨 住宿（优先家庭套间/公寓方案）</td></tr>
+    <tr><td>　苏黎世</td><td>2晚 × ~$300</td><td>$600</td></tr>
+    <tr><td>　因特拉肯</td><td>3晚 × ~$300</td><td>$900</td></tr>
+    <tr><td>　巴黎</td><td>4晚 × ~$400</td><td>$1,600</td></tr>
+    <tr><td>　纽约</td><td>2晚 × ~$350</td><td>$700</td></tr>
+    <tr><td>　<em>住宿小计</em></td><td><em>11晚</em></td><td><em><strong>$3,800</strong></em></td></tr>
+    <tr><td>🍽 餐饮</td><td>14天 × ~$120/天（4人）</td><td>$1,700</td></tr>
+    <tr><td>🎫 门票+活动</td><td>少女峰+卢浮宫+凡尔赛+自由女神+百老汇...</td><td>$1,800-2,200</td></tr>
+    <tr><td>🛡 保险+杂项</td><td>旅行保险+WiFi+应急</td><td>$500-700</td></tr>
+    <tr style="font-size:.85em;color:var(--m)"><td>🛍 购物</td><td>纪念品+买手信</td><td>$500-1,000</td></tr>
+  </table>
+
+  <div class="budget-total">
+    <div class="amount">~$15,000 - $16,500</div>
+    <div class="sub">约 ¥108,000 - ¥119,000</div>
+    <div style="margin-top:8px;font-size:.9em;color:var(--m)">（不含购物）比原方案省约$3,000，主要省在住宿（套间vs双房）和机票</div>
+  </div>
+
+  <div class="tip">💡 <strong>省钱亮点：</strong><br>
+  · 机票全直飞仅$5,296（4人）<br>
+  · 住宿用套间/公寓比双房省~$3,000-4,000<br>
+  · 欧洲博物馆18岁以下大多免费（Amy和Simon省门票）<br>
+  · 公寓有厨房，早餐自己做可省~$500</div>
+</div>
+
+<!-- WEATHER -->
+<div class="s">
+  <h2>🌡️ 8月天气 & 穿衣指南</h2>
+  <table>
+    <tr><th>城市</th><th>气温</th><th>穿什么</th><th>必带</th></tr>
+    <tr><td>🇨🇭 苏黎世</td><td>18-28°C</td><td>短袖+薄外套</td><td>☂️ 折叠伞</td></tr>
+    <tr><td>🇨🇭 因特拉肯</td><td>山谷 19-25°C</td><td>T恤+抓绒</td><td>🥾 舒适步行鞋</td></tr>
+    <tr><td>⛰️ 少女峰顶</td><td style="color:var(--r);font-weight:700">❄️ -5 ~ 0°C</td><td style="font-weight:700">🧥 厚外套+手套！</td><td>🕶️ 墨镜（雪地反光）</td></tr>
+    <tr><td>🇫🇷 巴黎</td><td>20-30°C</td><td>夏装+薄外套</td><td>🧴 防晒SPF50</td></tr>
+    <tr><td>🇺🇸 纽约</td><td>24-32°C</td><td>轻便透气</td><td>☂️ 折叠伞（雷阵雨）</td></tr>
+  </table>
+</div>
+
+<!-- VISA -->
+<div class="s">
+  <h2>🛂 签证信息</h2>
+  <table>
+    <tr><th>谁</th><th>护照</th><th>需要签证？</th><th>在哪办</th></tr>
+    <tr><td>👨 晓波</td><td>中国护照</td><td>✅ 法国申根签</td><td>西雅图 TLScontact</td></tr>
+    <tr><td>👩 唐艺</td><td>中国护照</td><td>✅ 法国申根签</td><td>南京/上海签证中心</td></tr>
+    <tr><td>👧 Amy</td><td>美国护照</td><td>❌ 免签90天</td><td>—</td></tr>
+    <tr><td>👦 Simon</td><td>美国护照</td><td>❌ 免签90天</td><td>—</td></tr>
+  </table>
+  <div class="hl">📅 建议5月中旬预约西雅图TLScontact，材料清单已准备好</div>
+</div>
+
+<!-- CHECKLIST -->
+<div class="s">
+  <h2>📝 出发前清单</h2>
+  <div class="grid">
+    <div class="card">
+      <h4>3-4月（现在）</h4>
+      <p>☐ Track flight prices<br>☐ France-Visas注册账号<br>☐ 收集签证材料<br>☐ 护照有效期检查</p>
+    </div>
+    <div class="card">
+      <h4>5月</h4>
+      <p>☐ TLScontact预约西雅图<br>☐ 买旅行保险<br>☐ Booking.com订酒店（免费取消）<br>☐ 买GoldenPass火车票</p>
+    </div>
+    <div class="card">
+      <h4>6月</h4>
+      <p>☐ 拿到签证<br>☐ 正式买机票<br>☐ 预约少女峰铁路<br>☐ 预约卢浮宫/凡尔赛门票</p>
+    </div>
+    <div class="card">
+      <h4>7月</h4>
+      <p>☐ 确认所有酒店<br>☐ 预订百老汇门票<br>☐ 租车预订<br>☐ 打包行李清单</p>
+    </div>
+  </div>
+</div>
+
+<footer>
+  <p>🌍 陈家2026暑假旅行计划 · v5.0 · 2026年3月5日</p>
+  <p>由 Sky ☁️ 协助规划 · 价格为预估，以实际预订为准</p>
+</footer>
+
+</div>
+</body>
+</html>
